@@ -18,7 +18,7 @@ test('Prepared help covers store questions in French and Arabic with the same to
       for (const link of reply.links) {
         assert.ok(link.label.length > 0);
         if (link.href.startsWith('/informations/')) assert.ok(information[link.href.slice('/informations/'.length)]);
-        else assert.ok(['/recherche', '/compte', 'https://wa.me/212644535251', 'tel:+212522900590'].includes(link.href));
+        else assert.ok(['/recherche', '/compte', 'https://wa.me/212644605258', 'tel:+212522900590'].includes(link.href));
       }
     }
   }
@@ -60,7 +60,7 @@ test('Unknown questions stay honest and offer an encoded catalogue search or rea
     assert.equal(url.origin, 'https://www.goelec.ma');
     assert.equal(url.pathname, '/recherche');
     assert.equal(url.searchParams.get('q'), question);
-    assert.equal(reply.links[1].href, 'https://wa.me/212644535251');
+    assert.equal(reply.links[1].href, 'https://wa.me/212644605258');
     assert.ok(!reply.text.includes(question));
     assert.deepEqual(answerHelpQuestion(question, locale), reply);
   }

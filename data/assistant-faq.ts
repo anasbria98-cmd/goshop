@@ -5,7 +5,7 @@ type Localized = Record<HelpLocale, string>;
 type HelpTopic = { id: string; question: Localized; answer: Localized; links: { label: Localized; href: string }[]; matches: RegExp };
 
 const catalogue = { label: { fr: "Rechercher dans le catalogue", ar: "البحث في الكتالوج" }, href: "/recherche" };
-const whatsapp = { label: { fr: "Contacter GO ELEC sur WhatsApp", ar: "التواصل مع GO ELEC عبر واتساب" }, href: "https://wa.me/212644535251" };
+const whatsapp = { label: { fr: "Contacter GO ELEC sur WhatsApp", ar: "التواصل مع GO ELEC عبر واتساب" }, href: "https://wa.me/212644605258" };
 
 /** Prepared guidance based on the existing store information pages, not AI. */
 const topics: HelpTopic[] = [
@@ -26,7 +26,7 @@ const topics: HelpTopic[] = [
   },
   {
     id: "contact", question: { fr: "Contacter GO ELEC", ar: "التواصل مع GO ELEC" },
-    answer: { fr: "Notre équipe vous accompagne avant et après votre commande. Contactez-nous sur WhatsApp au 06 44 53 52 51 ou par téléphone au 05 22 90 05 90.", ar: "يساعدك فريقنا قبل الطلب وبعده. تواصل معنا عبر واتساب على 06 44 53 52 51 أو عبر الهاتف على 05 22 90 05 90." },
+    answer: { fr: "Notre équipe vous accompagne avant et après votre commande. Contactez-nous sur WhatsApp au 06 44 60 52 58 ou par téléphone au 05 22 90 05 90.", ar: "يساعدك فريقنا قبل الطلب وبعده. تواصل معنا عبر واتساب على 06 44 60 52 58 أو عبر الهاتف على 05 22 90 05 90." },
     links: [whatsapp, { label: { fr: "Appeler GO ELEC", ar: "الاتصال بـ GO ELEC" }, href: "tel:+212522900590" }], matches: /contact|whatsapp|telephon|appeler|humain|equipe|conseiller|تواصل|واتساب|هاتف|اتصال/,
   },
   {

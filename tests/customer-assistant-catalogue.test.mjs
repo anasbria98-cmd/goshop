@@ -36,7 +36,7 @@ test('Store replies cite existing policies and contacts without invented fees, t
  for(const question of ['Est-ce que vous livrez partout au Maroc ?','Vous livrez à Casablanca ?','Combien coûte la livraison ?','Quel est le délai de livraison ?']){
  const reply=ask(question);assert.match(reply.text,/pas d’information confirmée/);assert.doesNotMatch(reply.text,/livraison (?:est )?gratuite|24h|48h|30 DH/);assert.ok(reply.links.some(l=>l.href==='/informations/livraison'));
  }
- assert.match(ask('Je veux parler avec quelqu’un.').text,/06 44 53 52 51/);
+ assert.match(ask('Je veux parler avec quelqu’un.').text,/06 44 60 52 58/);
  assert.match(ask('Quel est votre numéro WhatsApp ?').text,/contact@goelec.ma/);
  assert.match(ask('Comment puis-je commander ?').text,/panier/);
  assert.match(ask('Je peux commander par WhatsApp ?').text,/confirmera/);

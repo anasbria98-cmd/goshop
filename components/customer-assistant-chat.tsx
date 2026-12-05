@@ -54,7 +54,7 @@ export default function AssistantChat({ open, onClose }: { open: boolean; onClos
       setMessages((current) => [...current, {id:replyId,role:"assistant",content:reply.text,links:reply.links}]);
     } catch {
       const replyId = nextId.current++;
-      setMessages((current) => [...current,{id:replyId,role:"assistant",content:ar?"الخدمة غير متاحة مؤقتاً. حاول مجدداً أو تواصل مع GO ELEC.":"L’assistance est temporairement indisponible. Réessayez ou contactez GO ELEC.",links:[{label:"WhatsApp GO ELEC",href:"https://wa.me/212644535251"}]}]);
+      setMessages((current) => [...current,{id:replyId,role:"assistant",content:ar?"الخدمة غير متاحة مؤقتاً. حاول مجدداً أو تواصل مع GO ELEC.":"L’assistance est temporairement indisponible. Réessayez ou contactez GO ELEC.",links:[{label:"WhatsApp GO ELEC",href:"https://wa.me/212644605258"}]}]);
     } finally {
       busyRef.current = false;
       setPending(false);

@@ -58,9 +58,9 @@ export function Footer({ settings }: { settings: PublicStoreSettings }) {
               Votre spécialiste électrique au Maroc.
             </StoreText></p>
             <div className="footer-contacts">
-              <a href="https://wa.me/212644535251" target="_blank" rel="noopener noreferrer" aria-label={t("WhatsApp : 06 44 53 52 51")}>
+              <a href="https://wa.me/212644605258" target="_blank" rel="noopener noreferrer" aria-label={t("WhatsApp : 06 44 60 52 58")}>
                 <WhatsAppIcon />
-                <span>06 44 53 52 51</span>
+                <span>06 44 60 52 58</span>
               </a>
               <a href="tel:+212522900590" aria-label={`${t("Téléphone")} : 05 22 90 05 90`}>
                 <Phone size={18} aria-hidden="true" />

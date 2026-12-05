@@ -10,5 +10,5 @@ export async function askStoreAssistant(input:unknown):Promise<AssistantReply>{
   if(!parsed.success)return {text:'Précisez votre question (500 caractères maximum).',links:[],context:{terms:[],ids:[]}};
   const {question,locale,context,currentSlug}=parsed.data;
   try{return answerCatalogueQuestion(question,await loadAssistantSource(locale),context,locale,currentSlug);}
-  catch(error){unstable_rethrow(error);return {text:locale==='ar'?'الكتالوج غير متاح مؤقتاً. لا يمكنني تأكيد الأسعار أو المخزون الآن؛ حاول مجدداً أو تواصل مع GO ELEC.':'Le catalogue est temporairement indisponible. Je ne peux pas confirmer les prix ou le stock actuellement. Réessayez ou contactez GO ELEC.',links:[{label:'WhatsApp GO ELEC',href:'https://wa.me/212644535251'}],context:context??{terms:[],ids:[]}};}
+  catch(error){unstable_rethrow(error);return {text:locale==='ar'?'الكتالوج غير متاح مؤقتاً. لا يمكنني تأكيد الأسعار أو المخزون الآن؛ حاول مجدداً أو تواصل مع GO ELEC.':'Le catalogue est temporairement indisponible. Je ne peux pas confirmer les prix ou le stock actuellement. Réessayez ou contactez GO ELEC.',links:[{label:'WhatsApp GO ELEC',href:'https://wa.me/212644605258'}],context:context??{terms:[],ids:[]}};}
 }
